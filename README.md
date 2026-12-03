@@ -64,3 +64,5 @@ I began investigating such questions in January 2026. The chronicle follows the 
 ---
 
 Please cite the individual manuscript title, Student W and the edition consulted.
+
+The original manuscript text is available under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/), to the extent Student W holds the relevant rights.
